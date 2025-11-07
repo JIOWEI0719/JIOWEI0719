@@ -1,5 +1,5 @@
 ## Hi there 👋
-#Jiowei is a CN undergraduate student majoring Electronic Imformation Engineering.
+# Jiowei is a CN undergraduate student majoring Electronic Imformation Engineering.
 
 - 🔭 I’m currently working on deep-learning Image Quality Assessment.
 - 🌱 I’m currently learning FPGA-coding, deep-learning technology.
